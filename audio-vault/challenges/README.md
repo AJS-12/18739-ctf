@@ -30,6 +30,5 @@ cp -r audio-vault/ $CMGR_DIR/
 
 cmgr update
 
-
 cmgr playtest 18739/audio-vault
 ```
